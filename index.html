@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ASKSIDNEYFX — Content Research: Fix the Trader, Fix the Mindset</title>
+<meta name="description" content="Content research brief for ASKSIDNEYFX — forex trading psychology for Kenya. What the community is actually saying, the TikTok trust gap, and content hooks for the 'Fix the trader, fix the mindset' series." />
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --panel-2: #1c2430;
+    --border: #2a3441;
+    --text: #e6edf3;
+    --muted: #9aa7b4;
+    --accent: #2ea043;
+    --accent-2: #58a6ff;
+    --gold: #d4a72c;
+    --danger: #f85149;
+    --radius: 12px;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 96px; }
+  .badge {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 0 0 8px;
+    letter-spacing: -0.5px;
+  }
+  .brand { color: var(--accent); }
+  .sub {
+    color: var(--muted);
+    font-size: 17px;
+    margin: 0 0 28px;
+  }
+  .meta {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+    margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+  }
+  .meta b { color: var(--text); font-weight: 600; }
+  h2 {
+    font-size: 23px;
+    margin: 48px 0 16px;
+    padding-top: 12px;
+    letter-spacing: -0.3px;
+  }
+  h2 .num {
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 16px;
+    margin-right: 10px;
+  }
+  h3 { font-size: 17px; margin: 28px 0 10px; }
+  p { margin: 0 0 16px; }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: #fff; }
+  .lead { font-size: 18px; color: var(--text); }
+  ul, ol { margin: 0 0 18px; padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    margin: 0 0 18px;
+  }
+  .card.accent { border-left: 3px solid var(--accent); }
+  .card.gold { border-left: 3px solid var(--gold); }
+  .card.danger { border-left: 3px solid var(--danger); }
+  .card.blue { border-left: 3px solid var(--accent-2); }
+  .quote {
+    font-family: var(--sans);
+    border-left: 3px solid var(--border);
+    padding: 4px 0 4px 18px;
+    margin: 0 0 14px;
+    color: var(--text);
+    font-style: italic;
+  }
+  .quote cite {
+    display: block;
+    font-style: normal;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+    margin: 0 0 24px;
+  }
+  .stat {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    text-align: center;
+  }
+  .stat .big { font-size: 30px; font-weight: 700; color: var(--accent); display: block; line-height: 1.1; }
+  .stat .big.danger { color: var(--danger); }
+  .stat .big.gold { color: var(--gold); }
+  .stat .lbl { font-size: 12.5px; color: var(--muted); margin-top: 6px; display: block; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 24px; font-size: 14.5px; }
+  th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+  td .src { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .hook {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .hook .tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  .hook .line { font-size: 17px; font-weight: 600; color: #fff; margin: 6px 0 8px; }
+  .hook .body { font-size: 14px; color: var(--muted); margin: 0; }
+  .pill {
+    display: inline-block; font-family: var(--mono); font-size: 11px;
+    padding: 2px 9px; border-radius: 999px; border: 1px solid var(--border);
+    color: var(--muted); margin: 0 6px 6px 0;
+  }
+  .toc { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 22px; margin-bottom: 40px; }
+  .toc h4 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; }
+  .toc a { color: var(--text); }
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+    font-size: 13px; color: var(--muted);
+  }
+  .src-list { font-size: 13.5px; }
+  .src-list li { margin-bottom: 8px; }
+  @media (max-width: 560px) {
+    h1 { font-size: 27px; }
+    .toc ol { columns: 1; }
+  }
+  @media print {
+    body { background: #fff; color: #111; }
+    .wrap { max-width: 100%; }
+    a { color: #1155cc; }
+    .card, .stat, .hook, .toc { border-color: #ccc; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <span class="badge">📊 ASKSIDNEYFX · CONTENT RESEARCH · synced 2026-06-13</span>
+
+  <h1><span class="brand">Fix the Trader,</span> Fix the Mindset</h1>
+  <p class="sub">Content research brief — forex trading psychology for the Kenyan market. What the community is actually saying, where the trust gap is, and the hooks to build on.</p>
+
+  <div class="meta">
+    <span><b>Brand:</b> ASKSIDNEYFX</span>
+    <span><b>Topic:</b> Forex · Trading Psychology · Kenya</span>
+    <span><b>Window:</b> Last 30 days (2026-05-14 → 2026-06-13)</span>
+    <span><b>Evidence:</b> 46 community items (12 TikTok · 12 YouTube · 11 Reddit · 11 X) + web context</span>
+    <span><b>Sources:</b> TikTok, YouTube, Reddit, X, Web</span>
+  </div>
+
+  <div class="toc">
+    <h4>In this brief</h4>
+    <ol>
+      <li><a href="#takeaway">The core takeaway</a></li>
+      <li><a href="#community">What the community says</a></li>
+      <li><a href="#trust-gap">The TikTok trust gap</a></li>
+      <li><a href="#tiktok-live">Live on Kenyan forex TikTok</a></li>
+      <li><a href="#kenya">The Kenya context</a></li>
+      <li><a href="#patterns">Key patterns</a></li>
+      <li><a href="#hooks">Content hooks &amp; angles</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </div>
+
+  <h2 id="takeaway"><span class="num">01</span>The core takeaway</h2>
+  <div class="card accent">
+    <p class="lead" style="margin-bottom:0;">The loudest trading conversations this month are all <strong>psychology, not strategy</strong> — and the single idea the community keeps validating is <strong>"get good at losing."</strong> That is "Fix the trader, fix the mindset" in the audience's own words. Position against the lifestyle-flexing forex TikTok norm (which has a documented, citable credibility crisis), speak natively to Kenya's regulated, M-Pesa-funded, under-35 market, and lean on confession/post-mortem formats that reliably top the charts.</p>
+  </div>
+
+  <h2 id="community"><span class="num">02</span>What the community is actually saying</h2>
+  <p>The three highest-engagement trading threads of the last 30 days are <strong>all mindset stories</strong> — none are about setups, indicators, or signals.</p>
+
+  <div class="stat-grid">
+    <div class="stat"><span class="big">587</span><span class="lbl">upvotes — "what finally made me profitable after 7 years"</span></div>
+    <div class="stat"><span class="big">347</span><span class="lbl">upvotes — "I'm quitting trading"</span></div>
+    <div class="stat"><span class="big">304</span><span class="lbl">upvotes — "what makes traders profitable can't be found on YouTube"</span></div>
+  </div>
+
+  <div class="card gold">
+    <h3 style="margin-top:0;">The "get good at losing" thesis</h3>
+    <p>The top thread in <a href="https://www.reddit.com/r/Daytrading/comments/1tr7bl7/this_is_what_finally_made_me_a_profitable_trader/">r/Daytrading</a> (587 upvotes, 287 comments) is one trader explaining what finally clicked after 7 years. The top comment crystallizes the entire content angle:</p>
+    <div class="quote">"The part about 'getting good at losing' is what most traders never understand. A 49% win rate being profitable really shows trading is more about risk/reward and discipline than being right all the time."<cite>— u/panipuriftw · 121 upvotes</cite></div>
+    <div class="quote">"This is what risk management — including managing out emotions as a risk — looks like. Super high win rate with relatively small premiums, but traded consistently every day."<cite>— u/HelloEarthSpaceWorld · 39 upvotes</cite></div>
+  </div>
+
+  <p>The community even debates the premise head-on. <a href="https://www.reddit.com/r/Trading/comments/1tum0xa/what_matters_more_in_forex_strategy_or_psychology/">"What Matters More in Forex: Strategy or Psychology?"</a> in r/Trading lands where you'd want it: "They both matter, but psychology > strategy." A dissent worth addressing in content — "I would prioritize strategy over psychology; psychological strength is a secondary byproduct that develops with time" — is itself a ready-made debate hook.</p>
+
+  <div class="card danger">
+    <h3 style="margin-top:0;">The emotional wreckage side is just as loud</h3>
+    <p><a href="https://www.reddit.com/r/Daytrading/comments/1tv0v1l/im_quitting_trading/">"I'm quitting trading"</a> pulled 347 upvotes and 437 comments — the comment section reads half therapy, half intervention. A 6-year veteran argues in <a href="https://www.reddit.com/r/Daytrading/comments/1to6zl3/after_trading_for_6_years_i_realized_what/">a 304-upvote thread</a> that the real edge "can't be found on YouTube" — it's screen time, journaling, and self-awareness, not another indicator. <a href="https://www.reddit.com/r/Trading/comments/1tktax1/intelligence_and_trading/">r/Trading</a> spent 68 comments debating whether intelligence even helps, landing on <strong>temperament beats IQ</strong>. A fresh <a href="https://www.reddit.com/r/Trading/comments/1u3urto/forex_traders_whats_your_i_learned_the_hard_way/">"I learned the hard way" confession thread</a> opened this week — proof the format is evergreen.</p>
+  </div>
+
+  <h2 id="trust-gap"><span class="num">03</span>The TikTok trust gap — your differentiation, with receipts</h2>
+  <p>Forex TikTok has a <strong>documented credibility crisis</strong>. <a href="https://goodmoneyguide.com/trading/just-80-of-forex-advice-on-tiktok-is-misleading-i-think-its-more/">BrokerChooser analyzed 100 top-performing forex TikToks</a> — the numbers are the exact gap a psychology-first brand fills:</p>
+
+  <div class="stat-grid">
+    <div class="stat"><span class="big danger">80%</span><span class="lbl">potentially misleading advice</span></div>
+    <div class="stat"><span class="big danger">50%</span><span class="lbl">pure money / lifestyle flexing, zero trading context</span></div>
+    <div class="stat"><span class="big gold">23%</span><span class="lbl">contain actual trading information</span></div>
+    <div class="stat"><span class="big danger">6%</span><span class="lbl">encourage viewers to do their own research</span></div>
+  </div>
+
+  <p>Per <a href="https://www.itnewsafrica.com/2025/05/survey-reveals-80-of-tiktok-forex-advice-may-be-misleading/">IT News Africa</a>, 33% of traders admit fin-fluencers influenced real trading decisions and 49% of consumers rely on their recommendations. Many of those creators earn more from <strong>broker referral payouts than from trading itself</strong> — and audiences increasingly know it.</p>
+
+  <div class="card danger">
+    <h3 style="margin-top:0;">The cautionary tale already went viral — in Kenya</h3>
+    <p><a href="https://www.youtube.com/watch?v=kg-2Ny1fafc">"The Dark World of Forex Trading"</a> by <strong>Found In Africa</strong> has 1.2M views, 15.4K likes, and 1,700 comments — a documentary-style takedown of the fake-wealth forex scene, anchored on Kenya's own "Kenyan Prince":</p>
+    <div class="quote">"By 2023, this 21-year-old had crowned himself as Kenya's youngest sponsor… casually spreading out 6 million Kenyan shillings in cash across the table like it was laundry day."<cite>— Found In Africa · 1.2M views</cite></div>
+    <div class="quote">"Welcome to the world of Forex trading millionaires, where the cars are rented, the watches are fake, and the message is simple and seductive: I've made millions trading Forex, and you can too."<cite>— Found In Africa</cite></div>
+    <p style="margin-bottom:0;">An audience that has already watched a million-view exposé of the flex is primed for the opposite. The credibility-first lane is open.</p>
+  </div>
+
+  <p>X/Twitter shows the same pattern from a different angle. A live pull of forex posts for this niche surfaced almost entirely <strong>signal-sellers funneling to Telegram</strong>, not discussion — e.g. <a href="https://x.com/franklinokoro12/status/2065698718309859722">@franklinokoro12</a>: "Profit Maximisation Strategy: An Infallible 💯 Pips… Join my Telegram community where I share forex trading ideas free." Engagement was near zero (single-digit likes across the set), so there's no real community conversation to compete with — only promotional noise to stand apart from.</p>
+
+  <div class="card blue">
+    <p style="margin:0;"><strong>The positioning move:</strong> No Lambos. No "I made $10k while you slept." No Telegram funnel. Just the journal, the loss, the rule you broke, and the fix. In a feed that is 50% flexing and 6% honest, authenticity <em>is</em> the differentiation — and you can cite the exact figures that prove the gap exists.</p>
+  </div>
+
+  <h2 id="tiktok-live"><span class="num">04</span>Live on Kenyan forex TikTok — what's pulling views now</h2>
+  <p>A direct pull of <strong>12 videos</strong> from <span class="pill">#forexkenya</span> <span class="pill">#tradingpsychology</span> this month — 291K combined views. The format split mirrors the trust-gap study: indicator demos and comedy bits out-reach pure psychology talk, but the psychology angle is underserved and open.</p>
+
+  <table>
+    <tr><th>Creator</th><th>Video / angle</th><th>Signal</th></tr>
+    <tr>
+      <td><a href="https://www.tiktok.com/@yo.forex3/video/7650079755903012117">@yo.forex3</a></td>
+      <td>Bollinger Bands "liquidity cloud" indicator breakdown</td>
+      <td>108.5K views · 3.4K likes</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.tiktok.com/@kay.fx1/video/7647231493407853832">@kay.fx1</a></td>
+      <td>"You Dey craze 🤣" — comedy skit, #kayfx #forexkenya</td>
+      <td>76.9K views · 4.9K likes</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.tiktok.com/@uncle_wu6/video/7650501075513904402">@uncle_wu6</a></td>
+      <td>"The way you think is affecting your trading results" — pure psychology</td>
+      <td>621 views · 62 likes</td>
+    </tr>
+  </table>
+
+  <div class="card accent">
+    <p style="margin:0;"><strong>What the split shows:</strong> the highest-reach Kenyan forex TikToks right now are indicator demos (@yo.forex3) and comedy (@kay.fx1). Straight mindset content (@uncle_wu6, same hashtags, same week) sat at 621 views. The opportunity is the bridge format — <strong>psychology delivered through a chart or a laugh</strong>, not a lecture. Pair the discipline lesson with a visual setup or a punchline so it travels the way the indicator and comedy posts do.</p>
+  </div>
+
+  <p>On the long-form side, the psychology demand is explicit. <a href="https://www.youtube.com/watch?v=YfhHuqUMz3U">"Trading Psychology and the 5 Rules to Follow"</a> (The Moving Average, 680K views) opens by naming the audience directly:</p>
+  <div class="quote">"People do not type in 'trader psychology' into the search bar unless they've lost a substantial amount of money."<cite>— The Moving Average · 680K views</cite></div>
+  <p><a href="https://www.youtube.com/watch?v=990oOC-bHxA">JeaFx's candlestick breakdown</a> (2.7M views) frames price action itself as psychology — "when we're looking at candles, we are looking at market psychology" — which is the exact bridge between technical content and the mindset angle.</p>
+
+  <h2 id="kenya"><span class="num">05</span>The Kenya context — speak the local market</h2>
+  <p>Kenya is a <strong>regulated, youth-driven boom market</strong>, not a gray zone — content that names local rails and rules reads native; generic dollar-account advice does not.</p>
+
+  <table>
+    <tr><th>Signal</th><th>What it means for content</th></tr>
+    <tr>
+      <td><strong>East Africa's most active retail forex market</strong><span class="src">ForexBrokers.com</span></td>
+      <td>Large, engaged local audience already searching for trading content.</td>
+    </tr>
+    <tr>
+      <td><strong>14+ CMA-licensed brokers</strong> (FXPesa, Pepperstone, Scope Markets)<span class="src">ForexBrokers.com</span></td>
+      <td>Name real local brokers, the 1:400 leverage cap, and client-fund segregation to sound native.</td>
+    </tr>
+    <tr>
+      <td><strong>M-Pesa is the standard funding rail</strong><span class="src">ForexBrokers.com · r/Forex_Reddit</span></td>
+      <td>Talk in KES and M-Pesa deposits/withdrawals, not abstract USD examples. The <a href="https://www.reddit.com/r/Forex_Reddit/comments/1tjd7e7/best_forex_broker_kenya/">"Best forex broker Kenya?" thread</a> (77 comments) ranks BlackBull Markets first specifically for "execution and M-Pesa support."</td>
+    </tr>
+    <tr>
+      <td><strong>75% of the population is under 35</strong><span class="src">allAfrica</span></td>
+      <td>Mobile-first, TikTok-native audience that learns in Telegram groups and mentorship circles.</td>
+    </tr>
+    <tr>
+      <td><strong>2026 CMA reforms + regulated volumes up 80%+</strong><span class="src">Dawan Africa</span></td>
+      <td>"Trade regulated, trade disciplined" is timely and on-message right now.</td>
+    </tr>
+  </table>
+
+  <p><strong>The monetization pattern is mentorship</strong> — and it's visible on both sides. An 8-year trader on <a href="https://www.reddit.com/r/Business_Ideas/comments/1tljfzk/i_have_a_business_idea_but_im_not_sure_how_to/">r/Business_Ideas</a> is building exactly the model this content implies: free 1-on-1 mentorship as the front end, paid depth behind it. That is the credible, psychology-first version of what the flexers fake.</p>
+
+  <h2 id="patterns"><span class="num">06</span>Key patterns</h2>
+  <ol>
+    <li><strong>Psychology content owns the engagement crown</strong> — the month's three biggest threads (587 / 347 / 304 upvotes) are all mindset, not strategy.</li>
+    <li><strong>"Get good at losing" is the validated hook</strong> — 49% win rate profitability, losses as tuition, emotions as a managed risk.</li>
+    <li><strong>The TikTok trust gap is quantified and citable</strong> — 80% misleading, 50% flexing, 6% encouraging research. Differentiation with proof.</li>
+    <li><strong>Kenya specifics make content native</strong> — M-Pesa, CMA licensing, KES amounts, named local brokers, an under-35 audience.</li>
+    <li><strong>Confession / post-mortem formats recur reliably</strong> — "I'm quitting," "I learned the hard way," "what finally made me profitable" translate directly into TikTok hooks.</li>
+  </ol>
+
+  <h2 id="hooks"><span class="num">07</span>Content hooks &amp; angles for the series</h2>
+  <p>Ready-to-shoot angles, each grounded in a signal above.</p>
+
+  <div class="hook">
+    <span class="tag">Hook · the contrarian truth</span>
+    <p class="line">"You can be wrong 51% of the time and still get paid. Here's the math TikTok won't show you."</p>
+    <p class="body">Built on the 49% win-rate thread. Whiteboard the risk/reward math. Anti-flex, pro-discipline.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Hook · the trust gap</span>
+    <p class="line">"80% of forex advice on TikTok is misleading. I'll prove I'm in the other 20%."</p>
+    <p class="body">Open with the BrokerChooser stat. Then do the thing 6% of creators do: tell them to verify everything, including you.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Hook · the confession</span>
+    <p class="line">"The trade that made me want to quit — and the one rule that brought me back."</p>
+    <p class="body">Mirrors the 437-comment 'I'm quitting' thread. Vulnerability is the format the community rewards hardest.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Hook · local &amp; native</span>
+    <p class="line">"Funded my account with M-Pesa, blew it in a week. What no Kenyan forex guru tells you."</p>
+    <p class="body">KES amounts, CMA-licensed broker, the under-35 reality. Speaks directly to the local audience.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Hook · the reframe</span>
+    <p class="line">"Stop trying to win every trade. Start trying to lose well."</p>
+    <p class="body">The thesis statement of the whole series. Series title card material.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Hook · the bridge format</span>
+    <p class="line">"This candlestick is a panic attack. Here's the mindset behind every wick."</p>
+    <p class="body">Indicator/chart demos out-reach pure mindset talk on #forexkenya (108K vs 621 views). Smuggle the psychology lesson inside a chart breakdown — the format that already travels.</p>
+  </div>
+  <div class="hook">
+    <span class="tag">Series spine · "Fix the trader, fix the mindset"</span>
+    <p class="line">One mindset flaw per episode → name it → show the cost → give the fix.</p>
+    <p class="body">FOMO · revenge trading · overtrading · cutting winners early · no journal · no plan. Each maps to a documented community pain point.</p>
+  </div>
+
+  <div style="margin-top:8px;">
+    <span class="pill">#forexkenya</span><span class="pill">#tradingpsychology</span><span class="pill">#fixthemindset</span>
+    <span class="pill">#forextrader</span><span class="pill">#priceaction</span><span class="pill">#mpesatrading</span>
+    <span class="pill">#disciplineoverprofit</span><span class="pill">#asksidneyfx</span>
+  </div>
+
+  <h2 id="sources"><span class="num">08</span>Sources</h2>
+  <p style="color:var(--muted);font-size:14px;">Community evidence (last 30 days) via the last30days research engine; web context via supplemental search. Treat all third-party figures as cited, not endorsed.</p>
+  <ul class="src-list">
+    <li><strong>TikTok (#forexkenya, #tradingpsychology):</strong> <a href="https://www.tiktok.com/@yo.forex3/video/7650079755903012117">@yo.forex3 — Bollinger Bands</a> · <a href="https://www.tiktok.com/@kay.fx1/video/7647231493407853832">@kay.fx1 — comedy skit</a> · <a href="https://www.tiktok.com/@uncle_wu6/video/7650501075513904402">@uncle_wu6 — trading psychology</a></li>
+    <li><strong>YouTube:</strong> <a href="https://www.youtube.com/watch?v=kg-2Ny1fafc">Found In Africa — "The Dark World of Forex Trading"</a> · <a href="https://www.youtube.com/watch?v=YfhHuqUMz3U">The Moving Average — "Trading Psychology and the 5 Rules"</a> · <a href="https://www.youtube.com/watch?v=990oOC-bHxA">JeaFx — "Every Candlestick Tells a Story"</a></li>
+    <li><strong>X / Twitter:</strong> live forex-niche pull dominated by Telegram signal-funnels (e.g. <a href="https://x.com/franklinokoro12/status/2065698718309859722">@franklinokoro12</a>), near-zero engagement — promotional noise, not community discussion.</li>
+    <li><strong>Reddit — r/Daytrading:</strong> <a href="https://www.reddit.com/r/Daytrading/comments/1tr7bl7/this_is_what_finally_made_me_a_profitable_trader/">"This is what finally made me profitable after 7 years"</a> · <a href="https://www.reddit.com/r/Daytrading/comments/1tv0v1l/im_quitting_trading/">"I'm quitting trading"</a> · <a href="https://www.reddit.com/r/Daytrading/comments/1to6zl3/after_trading_for_6_years_i_realized_what/">"…can't be found on YouTube"</a></li>
+    <li><strong>Reddit — r/Trading &amp; r/Forex_Reddit:</strong> <a href="https://www.reddit.com/r/Trading/comments/1tum0xa/what_matters_more_in_forex_strategy_or_psychology/">"Strategy or Psychology?"</a> · <a href="https://www.reddit.com/r/Trading/comments/1u3urto/forex_traders_whats_your_i_learned_the_hard_way/">"I learned the hard way"</a> · <a href="https://www.reddit.com/r/Forex_Reddit/comments/1tjd7e7/best_forex_broker_kenya/">"Best forex broker Kenya?"</a></li>
+    <li><strong>BrokerChooser study</strong> (via <a href="https://goodmoneyguide.com/trading/just-80-of-forex-advice-on-tiktok-is-misleading-i-think-its-more/">Good Money Guide</a>, <a href="https://www.itnewsafrica.com/2025/05/survey-reveals-80-of-tiktok-forex-advice-may-be-misleading/">IT News Africa</a>) — 100 top forex TikToks analyzed.</li>
+    <li><strong>Kenya market &amp; regulation:</strong> <a href="https://www.forexbrokers.com/guides/kenya">ForexBrokers.com — Kenya</a> · <a href="https://www.dawan.africa/news/kenyas-new-cma-reforms-set-to-transform-forex-trading-amid-rising-ai-influence-in-2026">Dawan Africa — 2026 CMA reforms</a> · <a href="https://allafrica.com/stories/202511200055.html">allAfrica — youth forex revolution</a></li>
+    <li><strong>Trading psychology reference:</strong> <a href="https://www.mindmathmoney.com/articles/the-psychology-of-trading-why-traders-lose-money-mark-douglass-insights">Mark Douglas, "Trading in the Zone" (Mind Math Money)</a></li>
+  </ul>
+
+  <footer>
+    <p>📎 Prepared for <strong>ASKSIDNEYFX</strong> · <a href="https://mfmp112-karl.github.io/ASKSIDNEYFX/">mfmp112-karl.github.io/ASKSIDNEYFX</a><br/>
+    Generated 2026-06-13 from a 30-day social + web research pass across live TikTok, YouTube, Reddit, and X data plus web context. Window: 2026-05-14 → 2026-06-13. X coverage for this niche was thin and promotion-heavy (signal-sellers, not discussion), so the strongest community signal remains TikTok, YouTube, and Reddit.</p>
+  </footer>
+
+</div>
+</body>
+</html>
